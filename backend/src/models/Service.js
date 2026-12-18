@@ -1,0 +1,1 @@
+import mongoose from "mongoose";const schema=new mongoose.Schema({slug:{type:String,unique:true,required:true},title:{en:String,hi:String},description:{en:String,hi:String},category:String,isPublished:{type:Boolean,default:true},sortOrder:{type:Number,default:0},seo:{title:String,description:String}},{timestamps:true});export default mongoose.model("Service",schema);

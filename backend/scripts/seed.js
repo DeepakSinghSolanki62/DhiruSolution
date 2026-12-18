@@ -1,0 +1,1 @@
+import "dotenv/config";import mongoose from "mongoose";import Service from "../src/models/Service.js";import {services} from "./seed-data.js";await mongoose.connect(process.env.MONGODB_URI);for(const s of services)await Service.updateOne({slug:s.slug},{$set:s},{upsert:true});console.log("Services seeded");await mongoose.disconnect();

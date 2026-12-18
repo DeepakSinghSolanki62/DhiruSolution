@@ -1,0 +1,1 @@
+import Header from "@/components/Header";import Footer from "@/components/Footer";import {notFound} from "next/navigation";export default async function LangLayout({children,params}:{children:React.ReactNode,params:Promise<{lang:string}>}){const {lang}=await params;if(lang!=="en"&&lang!=="hi")notFound();return <><Header lang={lang}/>{children}<Footer lang={lang}/></>}

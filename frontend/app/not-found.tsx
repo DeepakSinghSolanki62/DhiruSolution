@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="container py-32 text-center"><h1 className="text-5xl font-black">404</h1><p className="mt-4 text-slate-500">This page could not be found.</p><a className="btn btn-primary mt-7" href="/en">Back to home</a></main>}
